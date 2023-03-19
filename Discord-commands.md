@@ -1,4 +1,4 @@
-_In the config.yml file you can change the prefix and the short preffix of the bot, by default their values are ``prefix: chatbot`` and ``short_prefix: cb``, also you can change the names of the commands in config.yml, so to understand it easier this document will call the commands by it config.yml node name for example the command that by default is write ``chatbot.ask.tts`` will be write in this document as ``prefix.ask.ask_tts``_
+_In the [config.yml](https://github.com/02loveslollipop/DiscordGPTChatBot/wiki/Structure-of-config.yml) file you can change the prefix and the short preffix of the bot, by default their values are ``prefix: chatbot`` and ``short_prefix: cb``, also you can change the names of the commands in config.yml, so to understand it easier this document will call the commands by it config.yml node name for example the command that by default is write ``chatbot.ask.tts`` will be write in this document as ``prefix.ask.ask_tts``_
 
 _all commands will be list with ``prefix`` but all works with ``short_prefix``_
 
