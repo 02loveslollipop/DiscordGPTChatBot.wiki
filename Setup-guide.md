@@ -25,7 +25,7 @@
 
 ## Easy method (Replit)
 
-1. Create a new replit and clone this repository or fork this [Replit](https://replit.com/@02loveslollipop/Frijolito23)
+1. Create a new replit and clone this repository or fork this [Replit](https://replit.com/@02loveslollipop/DiscordGPTChatBot?v=1)
 
 2. Create a copy of ``example_config.yml`` and rename it as ``config.yml`` open it and configure the bot **(A full guide of the config file can be found [here](https://github.com/02loveslollipop/DiscordGPTChatBot/wiki/Structure-of-config.yml))**:
 
