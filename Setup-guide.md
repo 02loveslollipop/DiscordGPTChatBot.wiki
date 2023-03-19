@@ -27,7 +27,7 @@
 
 1. Create a new replit and clone this repository or fork this [Replit](https://replit.com/@02loveslollipop/Frijolito23)
 
-2. Create a copy of ``example_config.yml`` and rename it as ``config.yml`` open it and configure the bot **(A full guide of the config file can be found [here](TODO: add link))**:
+2. Create a copy of ``example_config.yml`` and rename it as ``config.yml`` open it and configure the bot **(A full guide of the config file can be found [here](https://github.com/02loveslollipop/DiscordGPTChatBot/wiki/Structure-of-config.yml))**:
 
 ```yaml
 bot:
@@ -55,7 +55,7 @@ your_prefix.hello
 git clone https://github.com/02loveslollipop/xXfrijolito23Xx.git
 ```
 
-3. Create a copy of ``example_config.yml`` and rename it as ``config.yml`` open it and configure the bot **(A full guide of the config file can be found [here](TODO: add link))**:
+3. Create a copy of ``example_config.yml`` and rename it as ``config.yml`` open it and configure the bot **(A full guide of the config file can be found [here](https://github.com/02loveslollipop/DiscordGPTChatBot/wiki/Structure-of-config.yml))**:
 
 ```yaml
 bot:
@@ -123,7 +123,7 @@ git clone https://github.com/02loveslollipop/xXfrijolito23Xx.git
 cp example_config.yml config.yml
 ```
 
-10. Open ``config.yml`` and configure the bot **(A full guide of the config file can be found [here](TODO: add link))**:
+10. Open ``config.yml`` and configure the bot **(A full guide of the config file can be found [here](https://github.com/02loveslollipop/DiscordGPTChatBot/wiki/Structure-of-config.yml))**:
 
 ```yaml
 bot:
