@@ -137,7 +137,7 @@ open_ai:
 11. Now execute this command to update all the required libraries:
 
 ```bash
-pip -r /path/to/your/repo/requirements.txt
+pip install -r /path/to/your/repo/requirements.txt
 ```
 
 12. After that let's create a service so every time the system reboot it starts again the script:
@@ -184,4 +184,4 @@ sudo systemctl start dicord_bot.service
 
 ```discord
 your_call_sign.hello
-```v
+```
