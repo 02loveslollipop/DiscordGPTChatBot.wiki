@@ -137,13 +137,15 @@ open_ai:
 11. Now execute this command to update all the required libraries:
 
 ```bash
+sudo su
 pip install -r /path/to/your/repo/requirements.txt
+exit
 ```
 
 12. After that let's create a service so every time the system reboot it starts again the script:
 
 ```bash
-sudo nano /etc/systemd/system/discord_bot.service
+sudo nano /etc/systemd/system/discord.service
 ```
 
 13. In the file write this script, and then save it:
@@ -151,12 +153,13 @@ sudo nano /etc/systemd/system/discord_bot.service
 ```bash
 [Unit]
 Description=Discord bot service
+After=multi-user.target
 
 [Service]
+User=root
 Type=simple
-ExecStart=/usr/bin/python3 /path/to/your/repo/main.py
-Restart=always
-User=ubuntu
+WorkingDirectory=/home/CHANGE_TO_YOUR_USER/DiscordGPTChatBot/
+ExecStart=/usr/bin/python3 main.py
 
 [Install]
 WantedBy=multi-user.target
@@ -171,13 +174,13 @@ sudo systemctl daemon-reload
 15. Enable the service:
 
 ```bash
-sudo systemctl enable discord_bot.service
+sudo systemctl enable discord.service
 ```
 
 16. Start the service:
 
 ```bash
-sudo systemctl start dicord_bot.service
+sudo systemctl start dicord.service
 ```
 
 17. Now check in your Discord server using the command
