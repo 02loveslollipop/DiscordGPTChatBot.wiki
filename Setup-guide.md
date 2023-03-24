@@ -165,7 +165,7 @@ WantedBy=multi-user.target
 14. Reload the Systemd daemon to recognize the new service:
 
 ```bash
-sudo systemctl enable my-script.service
+sudo systemctl enable discord_bot.service
 ```
 
 15. Enable the service:
