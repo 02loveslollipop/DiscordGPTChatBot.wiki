@@ -32,10 +32,13 @@
 ```yaml
 bot:
   token: "YOUR_DISCORD_KEY" # Paste here the token you got from Discord Developer Portal
+  use_audio: False
 
 open_ai:
   token: "YOUR_OPEN_AI_KEY" # Paste here the OpenAI secret key you got from OpenAI platform
   role: "You are a helpful assistant." # Change here chatbot's role, this will change it's behavior answering questions
+
+
 ```
 
 3. Now press **Run**, the first time the Replit execute the  poetry package manager will install the required libraries so it will take a while
@@ -55,7 +58,12 @@ your_prefix.hello
 git clone https://github.com/02loveslollipop/xXfrijolito23Xx.git
 ```
 
-3. Create a copy of ``example_config.yml`` and rename it as ``config.yml`` open it and configure the bot **(A full guide of the config file can be found [here](https://github.com/02loveslollipop/DiscordGPTChatBot/wiki/Structure-of-config.yml))**:
+3. Install FFmpeg:
+```powershell
+winget install ffmpeg
+```
+
+4. Create a copy of ``example_config.yml`` and rename it as ``config.yml`` open it and configure the bot **(A full guide of the config file can be found [here](https://github.com/02loveslollipop/DiscordGPTChatBot/wiki/Structure-of-config.yml))**:
 
 ```yaml
 bot:
@@ -66,19 +74,19 @@ open_ai:
   role: "You are a helpful assistant." # Change here chatbot's role, this will change it's behavior answering questions
 ```
 
-4. Now in the root of the repository execute this command to update all the required libraries:
+5. Now in the root of the repository execute this command to update all the required libraries:
 
 ```powershell
 pip -r requirements.txt
 ```
 
-5. Then execute the python script in the root of the repository:
+6. Then execute the python script in the root of the repository:
 
 ```powershell
 python main.py
 ```
 
-6. Now check in your Discord server using the command
+7. Now check in your Discord server using the command
 
 ```discord
 your_call_sign.hello
