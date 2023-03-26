@@ -116,6 +116,7 @@ sudo apt install software-properties-common -y
 sudo add-apt-repository ppa:deadsnakes/ppa 
 sudo apt install python3.9 -y
 sudo apt install python3-pip -y
+sudo apt install ffmpeg -y
 ```
 7. Then we are going to check if we installed the correct version, it should say ``Python 3.9.xx``
 
