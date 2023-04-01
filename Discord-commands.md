@@ -18,7 +18,7 @@ _When using a command that includes a parameter, do no include the brackets ``<>
 
 * ``prefix.join``: Join to the voice channel where the user that invoke this command it’s connected, if the user that invoke the channel isn’t in a voice channel the bot will answer with a rejection message
 
-* ```prefix.leave``: The bot leave the channel where it’s connected, if the bot isn’t connected to a voice channel the bot will answer with an error message
+* ``prefix.leave``: The bot leave the channel where it’s connected, if the bot isn’t connected to a voice channel the bot will answer with an error message
 
 ## Chatbot related
 
