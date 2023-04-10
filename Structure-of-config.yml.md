@@ -14,6 +14,7 @@ This section contains all the configurations for the discord bot, the ``token`` 
 This section contains all the configuration for the openAI API to work and connect susccessfuly to OpenAI servers.
 * ``token`` (String): Saves the OpenAI private key, it can be obtain in the [View API Keys](https://platform.openai.com/account/api-keys)
 * ``model`` (String): Represent the OpenAI model that wil be use for the Chat bot, currently only ``gpt-3.5-turbo`` is available for chat completition, ``gpt-4`` could be available through regist in the [GPT-4 API waitlist](https://openai.com/waitlist/gpt-4-api)
+* ``temperature`` (String): Represent the temperature of the model, it allows the model to have a less deterministic behavior, more informationa about the temperature in gpt models can be found [here](https://platform.openai.com/docs/api-reference/chat/create#chat/create-temperature)
 * ``role`` (String): Is the role that will be give to the GPT model to change it's behavior, it can contains data that you want the bot to remember, but sometimes the model does not take this data into account, so it is necessary to use [Fine-tuning](https://platform.openai.com/docs/guides/fine-tuning)
 
 # Text answers node (text):
