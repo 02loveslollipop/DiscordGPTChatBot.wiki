@@ -92,24 +92,9 @@ python main.py
 your_call_sign.hello
 ```
 
-## Ubuntu in AWS setup **(ADVANCE)**
+## Ubuntu setup **(ADVANCE)**
 
-1. First you must log in to your AWS console and navigate to the EC2 dashboard
-
-2. After that click on the "Launch Instance" button and select the Ubuntu Server AMI.
-
-3. Now choose the instance type (for this case it doesn't require a lot of resources so an ``t2.micro`` would be enough) and configure the instance details, such as VPC, subnet, and security groups.
-
-4. In the "Add Storage" section, you can configure the size and type of storage (this instance doesn't require a lot of memory or a high speed memory so 8GB of GP2 is enough)
-In the "Add Tags" section, you can add any relevant tags to help you organize and track your instances.
-
-5. After the instances is setup access via SSH using the identity file that you use to setup the EC2 instance:
-
-```bash
-ssh -i "identityfile.pem" ubuntu@your_public_dns.compute-1.amazonaws.com
-```
-
-6. Install Python 3.9 in the EC2 instance, as this isn't the last release we are going to get it from the deadsnakes PPA:
+1. Install Python 3.9 in the EC2 instance, as this isn't the last release we are going to get it from the deadsnakes PPA:
 ```bash
 sudo apt update
 sudo apt install software-properties-common -y
@@ -118,21 +103,21 @@ sudo apt install python3.9 -y
 sudo apt install python3-pip -y
 sudo apt install ffmpeg -y
 ```
-7. Then we are going to check if we installed the correct version, it should say ``Python 3.9.xx``
+2. Then we are going to check if we installed the correct version, it should say ``Python 3.9.xx``
 
-8. Clone the repository:
+3. Clone the repository:
 
 ```bash
 git clone https://github.com/02loveslollipop/xXfrijolito23Xx.git
 ```
 
-9. Create a copy of ``example_config.yml`` and rename it as ``config.yml``:
+4. Create a copy of ``example_config.yml`` and rename it as ``config.yml``:
 
 ```bash
 cp example_config.yml config.yml
 ```
 
-10. Open ``config.yml`` and configure the bot **(A full guide of the config file can be found [here](https://github.com/02loveslollipop/DiscordGPTChatBot/wiki/Structure-of-config.yml))**:
+5. Open ``config.yml`` and configure the bot **(A full guide of the config file can be found [here](https://github.com/02loveslollipop/DiscordGPTChatBot/wiki/Structure-of-config.yml))**:
 
 ```yaml
 bot:
@@ -143,7 +128,7 @@ open_ai:
   role: "You are a helpful assistant." # Change here chatbot's role, this will change it's behavior answering questions
 ```
 
-11. Now execute this command to update all the required libraries:
+6. Now execute this command to update all the required libraries:
 
 ```bash
 sudo su
@@ -151,13 +136,13 @@ pip install -r /path/to/your/repo/requirements.txt
 exit
 ```
 
-12. After that let's create a service so every time the system reboot it starts again the script:
+7. After that let's create a service so every time the system reboot it starts again the script:
 
 ```bash
 sudo nano /etc/systemd/system/discord.service
 ```
 
-13. In the file write this script, and then save it:
+8. In the file write this script, and then save it:
 
 ```bash
 [Unit]
@@ -174,25 +159,25 @@ ExecStart=/usr/bin/python3 main.py
 WantedBy=multi-user.target
 ```
 
-14. Reload the Systemd daemon to recognize the new service:
+9. Reload the Systemd daemon to recognize the new service:
 
 ```bash
 sudo systemctl daemon-reload
 ```
 
-15. Enable the service:
+10. Enable the service:
 
 ```bash
 sudo systemctl enable discord.service
 ```
 
-16. Start the service:
+11. Start the service:
 
 ```bash
 sudo systemctl start dicord.service
 ```
 
-17. Now check in your Discord server using the command
+12. Now check in your Discord server using the command
 
 ```discord
 your_call_sign.hello
