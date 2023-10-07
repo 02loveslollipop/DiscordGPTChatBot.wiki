@@ -94,7 +94,7 @@ your_call_sign.hello
 
 ## Ubuntu setup **(ADVANCE)**
 
-1. Install Python 3.9 in the EC2 instance, as this isn't the last release we are going to get it from the deadsnakes PPA:
+1. Install Python 3.9 in the Ubuntu instance, as this isn't the last release we are going to get it from the deadsnakes PPA:
 ```bash
 sudo apt update
 sudo apt install software-properties-common -y
@@ -108,7 +108,7 @@ sudo apt install ffmpeg -y
 3. Clone the repository:
 
 ```bash
-git clone https://github.com/02loveslollipop/xXfrijolito23Xx.git
+git clone https://github.com/02loveslollipop/DiscordGPTChatBot.git
 ```
 
 4. Create a copy of ``example_config.yml`` and rename it as ``config.yml``:
