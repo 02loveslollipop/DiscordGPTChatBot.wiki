@@ -55,7 +55,7 @@ your_prefix.hello
 
 2. Clone the repository, you can either download the repository as a [.zip](https://github.com/02loveslollipop/xXfrijolito23Xx/archive/refs/heads/main.zip) and unzip, or clone the repository using git:
 ```powershell
-https://github.com/02loveslollipop/DiscordGPTChatBot.git
+git clone https://github.com/02loveslollipop/DiscordGPTChatBot.git
 ```
 
 3. Install FFmpeg:
