@@ -1,4 +1,4 @@
-In the [config.yml](https://github.com/02loveslollipop/DiscordGPTChatBot/wiki/Structure-of-config.yml) file you can change the prefix and the short preffix of the bot, by default their values are ``prefix: chatbot`` and ``short_prefix: cb``, also you can change the names of the commands in config.yml, so to understand it easier this document will call the commands by it default name.
+In the [config.yml](https://github.com/02loveslollipop/DiscordGPTChatBot/wiki/Structure-of-config.yml) file you can change the prefix and the short preffix of the bot, by default their values are ``prefix: chatbot`` and ``short_prefix: cb``, also you can change the names of the commands in config.yml, so to understand it easier, this document will call the commands by it default name.
 
 _all commands will be list with ``prefix`` but all works with ``short_prefix``_
 
